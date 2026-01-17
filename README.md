@@ -2,8 +2,6 @@
 
 **StepAnonymizer** is a modern, browser-based tool for anonymizing STEP (Standard for the Exchange of Product model data) files, commonly used in CAD/CAM software. It allows you to protect intellectual property by removing or obfuscating sensitive metadata, product names, and property values while maintaining the geometric integrity of the file.
 
-![StepAnonymizer Icon](https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/zap.svg)
-
 ## Features
 
 - **🛡️ Secure Processing**: All processing happens locally in your browser. Your files are never uploaded to any server.
@@ -26,11 +24,13 @@
 ## Getting Started
 
 1.  **Installation**:
+
     ```bash
     npm install
     ```
 
 2.  **Run Development Server**:
+
     ```bash
     npm run dev
     ```
@@ -49,6 +49,10 @@
     - Use the **Struktura** tab to rename specific parts.
     - Use the **Metadane** tab to clean up header information.
 4.  **Download**: Click "Pobierz Plik STEP" to save your anonymized file.
+
+## Credits
+
+Created with the assistance of Google Gemini.
 
 ## License
 
