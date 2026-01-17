@@ -816,7 +816,7 @@ const StepAnonymizer = () => {
               Step<span className="text-rose-400">Anon</span>
             </h1>
             <p className="text-[10px] text-zinc-500 font-mono tracking-wider">
-              v9.0 ATOMIC
+              v1.0.0
             </p>
           </div>
         </div>
@@ -1197,23 +1197,6 @@ const StepAnonymizer = () => {
                   </div>
                 </div>
               </Card>
-              <div className="p-5 bg-zinc-900/30 rounded-2xl border border-zinc-800/50 text-xs text-zinc-500 leading-relaxed">
-                <p className="mb-2 font-bold text-zinc-300">
-                  Strategia v9.0 (Atomic):
-                </p>
-                <ul className="list-disc pl-4 space-y-2">
-                  <li>Skrypt ignoruje kontekst nazwy parametru.</li>
-                  <li>
-                    Każda zmapowana encja (Product lub Property) ma podmieniane{" "}
-                    <span className="text-rose-400">WSZYSTKIE</span> stringi w
-                    swojej definicji.
-                  </li>
-                  <li>
-                    Naprawia to problem, gdy CAD traktuje klucz (np. "Material")
-                    jako nazwę do wyświetlenia.
-                  </li>
-                </ul>
-              </div>
             </div>
           </div>
         )}
